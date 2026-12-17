@@ -1,7 +1,7 @@
 <div align="center">
 
 # Gabriel Passos
-### Data Engineer · Software Engineer · Computational Physiology & Digital Health
+### Software Engineer · Data Health Engineer · Computational Physiology & Digital Health
 
 **Desenvolvendo software, modelos computacionais e plataformas orientadas a dados para investigar problemas reais — com foco crescente em fisiologia computacional, pesquisa biomédica e saúde digital.**
 
@@ -17,7 +17,7 @@
 
 ## Sobre
 
-Sou engenheiro de software e dados, pesquisador em tecnologia aplicada à saúde e docente universitário, com uma trajetória interdisciplinar em tecnologia, educação, pesquisa e desenvolvimento de soluções. Atuo na interseção entre **Engenharia de Dados, Engenharia de Software, Ciência de Dados, Fisiologia Computacional e Saúde Digital**.
+Sou Engenheiro de Software e Data Health Engineer, com trajetória interdisciplinar em tecnologia, educação, pesquisa aplicada e desenvolvimento de soluções. Atuo na interseção entre **Engenharia de Dados, Engenharia de Software, Ciência de Dados, Fisiologia Computacional e Saúde Digital**.
 
 Minha experiência foi construída em diferentes contextos — academia, educação, pesquisa, desenvolvimento de soluções e gestão de projetos. Isso me deu maturidade para compreender problemas, estruturar processos, dialogar com diferentes áreas e transformar necessidades complexas em entregas técnicas.
 
@@ -59,7 +59,8 @@ Explore os projetos em duas categorias: **produtos interativos**, para experimen
 | [NeuralRepo](https://github.com/iamdatagabs/neuralrepo) | Pesquisa experimental em deep learning para imagens médicas, TinyML e domain adaptation; inclui explorador interativo de MRI cerebral e comparação pareada de regiões NORMAL × TUMOR. |
 | [Coronary Monorepo](https://github.com/iamdatagabs/coronary_monorepo) | Pipeline de análise cardiovascular com estatística clínica, machine learning, calibração, métricas diagnósticas e explicabilidade. |
 | [CarbonApp](https://github.com/iamdatagabs/carbonapp) | Evolução de pesquisa em espectroscopia NIR para uma plataforma de produto: núcleo Python para análise de TOC, validação agrupada, estabilidade espectral, incerteza, interpretabilidade e exportação ONNX/TinyML; dashboard científico público e MVP de captura com Java/Spring Boot, PostgreSQL, web e Android. |
-| [SchoolOps](https://github.com/iamdatagabs/school) | Plataforma de gestão operacional escolar em .NET Core e PostgreSQL para solicitações, infraestrutura e acompanhamento de processos em redes com mais de 100 unidades. |\n| [PerfusionLab](https://github.com/iamdatagabs/perfusion_lab) | Plataforma experimental de fisiologia cardiovascular e circulação extracorpórea: modelos acoplados ODE/PDE, transporte convectivo-difusivo-reativo, campo transiente 2D de concentração axial/transversal, solver CFD reduzido por volumes finitos, visualização 3D e arquitetura Java/Spring Boot com persistência e processamento assíncrono. |
+| [SchoolOps](https://github.com/iamdatagabs/school) | Plataforma de gestão operacional escolar em .NET Core e PostgreSQL para solicitações, infraestrutura e acompanhamento de processos em redes com mais de 100 unidades. |
+| [PerfusionLab](https://github.com/iamdatagabs/perfusion_lab) | Plataforma experimental de fisiologia cardiovascular e circulação extracorpórea: modelos acoplados ODE/PDE, transporte convectivo-difusivo-reativo, campo transiente 2D de concentração axial/transversal, solver CFD reduzido por volumes finitos, visualização 3D e arquitetura Java/Spring Boot com persistência e processamento assíncrono. |
 | [SPLEEN](https://github.com/iamdatagabs/spleen) | Ambiente de simulação de perfusão esplâncnica em cirurgia digestiva: compartimentos arteriais regionais, pressão portal, balanços de fluxo, heterogeneidade microvascular, densidade capilar regional, campo de distância de troca tecidual, análise de sensibilidade e incerteza, Monte Carlo e MCMC exploratório. Evolução da interface 3D e da aplicação desktop Windows com Tauri. |
 
 ### Atualizações recentes — dezembro de 2026
@@ -85,7 +86,7 @@ Os projetos estão em desenvolvimento iterativo, com integração entre modelage
 <div align="center">
 
 ### Linguagens & desenvolvimento
-<img src="https://skillicons.dev/icons?i=python,java,kotlin,r,js,html,css&perline=8" alt="Python, Java, Kotlin, R, JavaScript, HTML e CSS" />
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,r,rust,js,html,css&perline=8" alt="Python, Java, Kotlin, R, JavaScript, HTML e CSS" />
 
 ### Backend, dados & infraestrutura
 <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mongodb,sqlite,docker&perline=8" alt="Spring Boot, FastAPI, PostgreSQL, MongoDB, SQLite e Docker" />
@@ -98,7 +99,7 @@ Os projetos estão em desenvolvimento iterativo, com integração entre modelage
 
 </div>
 
-**Stack aplicada nos projetos:** Python, R, Java 21, Kotlin, JavaScript, SQL, FastAPI, Spring Boot, PostgreSQL, RabbitMQ, pandas, PyArrow, DuckDB, MongoDB, Neo4j, SQLite, PyTorch, scikit-learn, ONNX, Docker, Tauri, OpenSCAD, LaTeX, GitHub Actions e GitHub Pages.
+**Stack aplicada nos projetos:** Python, R, Java 21, Kotlin, Rust, JavaScript, SQL, FastAPI, Spring Boot, PostgreSQL, RabbitMQ, pandas, PyArrow, DuckDB, MongoDB, Neo4j, SQLite, PyTorch, scikit-learn, ONNX, Docker, Tauri, OpenSCAD, LaTeX, GitHub Actions e GitHub Pages.
 
 **Métodos e ferramentas de engenharia:** modelagem ODE/PDE, métodos numéricos, volumes finitos (CFD reduzida), análise estatística, Monte Carlo, MCMC, análise de incerteza, APIs REST, mensageria assíncrona, workers distribuídos e visualização científica.
 
@@ -110,7 +111,6 @@ Os projetos estão em desenvolvimento iterativo, com integração entre modelage
 
 - **Mestrado em Ciência e Engenharia da Computação** — Universidade Estadual de Ponta Grossa (UEPG).
 - **Bacharelado em Geografia** — Universidade Federal de Viçosa (UFV).
-- **Mestrado Profissional em Medicina — Tecnologia em Saúde** — Universidade Estadual de Maringá (UEM), em andamento.
 
 ### Certificações e desenvolvimento profissional
 
