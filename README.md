@@ -1,9 +1,9 @@
 <div align="center">
 
 # Gabriel Passos
-### Software Engineer · Data Health Engineer · Computational Physiology & Digital Health
+### Software Engineer · Biomedical Data Science · Bioinformatics
 
-**Desenvolvendo software, modelos computacionais e plataformas orientadas a dados para investigar problemas reais — com foco crescente em fisiologia computacional, pesquisa biomédica e saúde digital.**
+**Engenharia de software, ciência de dados biomédicos e métodos computacionais para pesquisa em saúde — com interesse em bioinformática, doenças raras e medicina de precisão.**
 
 [![GitHub followers](https://img.shields.io/github/followers/iamdatagabs?style=flat&logo=github&label=Followers)](https://github.com/iamdatagabs?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=iamdatagabs&style=flat&color=blue)](https://github.com/iamdatagabs)
@@ -17,7 +17,7 @@
 
 ## Sobre
 
-Sou Engenheiro de Software e Data Health Engineer, com trajetória interdisciplinar em tecnologia, educação, pesquisa aplicada e desenvolvimento de soluções. Atuo na interseção entre **Engenharia de Dados, Engenharia de Software, Ciência de Dados, Fisiologia Computacional e Saúde Digital**.
+Sou Engenheiro de Software e Data Health Engineer, com trajetória interdisciplinar em tecnologia, educação, pesquisa aplicada e desenvolvimento de soluções. Atuo na interseção entre **Engenharia de Software, Ciência de Dados Biomédicos, Bioinformática e Saúde Digital**, desenvolvendo ferramentas reprodutíveis para análise de dados biológicos e investigação de problemas em saúde.
 
 Minha experiência foi construída em diferentes contextos — academia, educação, pesquisa, desenvolvimento de soluções e gestão de projetos. Isso me deu maturidade para compreender problemas, estruturar processos, dialogar com diferentes áreas e transformar necessidades complexas em entregas técnicas.
 
@@ -30,10 +30,15 @@ Sou bacharel em Geografia e mestre em Ciência e Engenharia da Computação. Meu
 - **Engenharia de Dados:** ingestão, transformação, validação, modelagem, qualidade e rastreabilidade de dados.
 - **Engenharia de Software:** APIs, backend, arquitetura modular, automação, testes, CI/CD e documentação.
 - **Analytics & Data Science:** estatística aplicada, análise exploratória, modelagem preditiva e visualização.
-- **Digital Health & Health AI:** informática médica, análise de dados clínicos, imagens médicas, IA explicável e sistemas de apoio à pesquisa e à decisão.
-- **Fisiologia Computacional & Engenharia Biomédica:** modelagem hemodinâmica, perfusão regional, transporte de concentração, simulação ODE/PDE, métodos numéricos e visualização científica.
+- **Biomedical Data Science & Bioinformatics:** integração e análise de dados biológicos, variantes, transcriptômica, imagens biomédicas, estatística e workflows reprodutíveis.
+- **AI for Health:** aprendizado de máquina, generalização, interpretabilidade, análise de incerteza e apoio computacional à pesquisa.
+- **Computational Physiology:** modelagem de processos fisiológicos, sinais biomédicos, simulação ODE/PDE e visualização científica.
 
 ---
+
+## Direcionamento científico
+
+Meu interesse de pesquisa está na **biomedicina computacional e bioinformática aplicadas a doenças raras**, especialmente na integração de dados moleculares, genômicos, transcriptômicos, clínicos e fenotípicos para investigar mecanismos fisiopatológicos, apoiar a identificação de biomarcadores e explorar hipóteses de medicina de precisão. Essa é uma direção de pesquisa em desenvolvimento; os projetos abaixo demonstram competências metodológicas complementares e não devem ser confundidos com estudos já realizados em doenças raras.
 
 ## Projetos em destaque
 
@@ -56,12 +61,12 @@ Explore os projetos em duas categorias: **produtos interativos**, para experimen
 | Repositório | Escopo técnico |
 |---|---|
 | [U.S. Electoral Observatory](https://github.com/iamdatagabs/voting_project) | Plataforma de engenharia de dados: pipeline Raw → Bronze → Silver → Gold, validação, DuckDB, FastAPI e dashboard. |
-| [NeuralRepo](https://github.com/iamdatagabs/neuralrepo) | Pesquisa experimental em deep learning para imagens médicas, TinyML e domain adaptation; inclui explorador interativo de MRI cerebral e comparação pareada de regiões NORMAL × TUMOR. |
+| [NeuralRepo](https://github.com/iamdatagabs/neuralrepo) | Framework experimental de deep learning para imagens biomédicas, generalização, domain adaptation e TinyML; demonstra competências de IA para pesquisa, sem validação em doenças raras. |
 | [Coronary Monorepo](https://github.com/iamdatagabs/coronary_monorepo) | Pipeline de análise cardiovascular com estatística clínica, machine learning, calibração, métricas diagnósticas e explicabilidade. |
-| [CarbonApp](https://github.com/iamdatagabs/carbonapp) | Evolução de pesquisa em espectroscopia NIR para uma plataforma de produto: núcleo Python para análise de TOC, validação agrupada, estabilidade espectral, incerteza, interpretabilidade e exportação ONNX/TinyML; dashboard científico público e MVP de captura com Java/Spring Boot, PostgreSQL, web e Android. |
+| [CarbonApp](https://github.com/iamdatagabs/carbonapp) | Pesquisa ambiental em espectroscopia NIR que demonstra métodos transferíveis de quimiometria, validação agrupada, estabilidade espectral e incerteza; não é um estudo biomédico: núcleo Python para análise de TOC, validação agrupada, estabilidade espectral, incerteza, interpretabilidade e exportação ONNX/TinyML; dashboard científico público e MVP de captura com Java/Spring Boot, PostgreSQL, web e Android. |
 | [SchoolOps](https://github.com/iamdatagabs/school) | Plataforma de gestão operacional escolar em .NET Core e PostgreSQL para solicitações, infraestrutura e acompanhamento de processos em redes com mais de 100 unidades. |
-| [PerfusionLab](https://github.com/iamdatagabs/perfusion_lab) | Laboratório de fisiologia cardiovascular com modelo 3D integrado a módulos de sinais e assinaturas de perfusão, simulações ODE/PDE, solver CFD reduzido, API Java/Spring Boot, processamento assíncrono e módulo computacional em Rust. Protótipo de pesquisa, sem validação clínica. |
-| [SPLEEN](https://github.com/iamdatagabs/spleen) | Ambiente de simulação de perfusão esplâncnica em cirurgia digestiva: compartimentos arteriais regionais, pressão portal, balanços de fluxo, heterogeneidade microvascular, densidade capilar regional, campo de distância de troca tecidual, análise de sensibilidade e incerteza, Monte Carlo e MCMC exploratório. Evolução da interface 3D e da aplicação desktop Windows com Tauri. |
+| [PerfusionLab](https://github.com/iamdatagabs/perfusion_lab) | Protótipo de fisiologia computacional e simulação biomédica com modelo 3D integrado a módulos de sinais e assinaturas de perfusão, simulações ODE/PDE, solver CFD reduzido, API Java/Spring Boot, processamento assíncrono e módulo computacional em Rust. Protótipo de pesquisa, sem validação clínica. |
+| [SPLEEN](https://github.com/iamdatagabs/spleen) | Protótipo de modelagem fisiológica e simulação de perfusão esplâncnica em cirurgia digestiva: compartimentos arteriais regionais, pressão portal, balanços de fluxo, heterogeneidade microvascular, densidade capilar regional, campo de distância de troca tecidual, análise de sensibilidade e incerteza, Monte Carlo e MCMC exploratório. Evolução da interface 3D e da aplicação desktop Windows com Tauri. |
 
 ### Atualizações recentes — dezembro de 2026
 
@@ -169,11 +174,12 @@ A engenharia também é feita de colaboração, formação de pessoas e constru�
 
 Tenho interesse em projetos e colaborações em:
 
-- Engenharia de Dados e plataformas analíticas;
-- Engenharia de Software e backend;
-- Ciência de Dados e IA aplicada;
-- Informática Médica, Saúde Digital e engenharia de software para saúde;
-- Fisiologia computacional, perfusão, modelagem biomédica e simulação de processos cirúrgicos.
+- Bioinformática e análise de dados ômicos;
+- Biomedicina computacional e pesquisa translacional;
+- Doenças raras, mecanismos moleculares e fenotipagem;
+- Ciência de Dados e IA aplicada à saúde;
+- Engenharia de Software para pesquisa biomédica;
+- Fisiologia computacional e modelagem de processos biológicos.
 
 **Código bem projetado, dados confiáveis e tecnologia orientada a problemas reais.**
 
