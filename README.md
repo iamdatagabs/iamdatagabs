@@ -40,6 +40,8 @@ Sou bacharel em Geografia e mestre em Ciência e Engenharia da Computação. Meu
 
 Meu interesse de pesquisa está na **biomedicina computacional e bioinformática aplicadas a doenças raras**, especialmente na integração de dados moleculares, genômicos, transcriptômicos, clínicos e fenotípicos para investigar mecanismos fisiopatológicos, apoiar a identificação de biomarcadores e explorar hipóteses de medicina de precisão. Essa é uma direção de pesquisa em desenvolvimento; os projetos abaixo demonstram competências metodológicas complementares e não devem ser confundidos com estudos já realizados em doenças raras.
 
+Plano metodológico e limites dessa direção: [Research Focus — Rare Disease Bioinformatics](RESEARCH_FOCUS.md).
+
 ## Projetos em destaque
 
 Explore os projetos em duas categorias: **produtos interativos**, para experimentar as aplicações publicadas, e **repositórios**, para consultar código, arquitetura, documentação e pipelines.
